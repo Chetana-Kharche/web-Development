@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    scroll-behavior: smooth;
+    background-color: #15c5d9;
+    border-left: 8px solid black;
+    border-right: 8px solid black;
+}
+
+/* Hero */
+.hero {
+    background: linear-gradient(to right, #0d6efd, #6610f2);
+    color: yellow;
+    padding: 90px 0;
+}
+
+.hero-content {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+.hero-img {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid white;
+}
+
+.hero-text {
+    text-align: left;
+}
+
+/* Section title */
+.section-title {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Skills */
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.skill-btn {
+    padding: 8px 16px;
+    border-radius: 20px;
+    font-weight: 500;
+}
+
+/* Skill colors */
+.skill-html { background: #e34c26; }
+.skill-css { background: #264de4; color: white; }
+.skill-js { background: #f7df1e; }
+.skill-bootstrap { background: #7952b3; color: white; }
+.skill-java { background: #f89820; }
+.skill-cpp { background: #1fa934; color: white; }
+
+/* Project images */
+.card-img-top {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin: 15px auto 0;
+    background-color: white;
+    padding: 5px;
+}
+
+/* Footer */
+footer {
+    background-color: #212529;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
